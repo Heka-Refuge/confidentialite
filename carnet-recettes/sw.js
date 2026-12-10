@@ -1,5 +1,5 @@
 // Hors ligne : on sert le cache tout de suite, puis on le met à jour en arrière-plan.
-const CACHE = 'carnet-v2';
+const CACHE = 'carnet-v3';
 const FILES = ['./', 'index.html', 'app.js', 'recettes.js', 'debutant.js', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
